@@ -1,0 +1,24 @@
+llm:
+  default_provider: openai
+  temperature: 0
+  max_tokens: 4096
+  timeout: 60
+
+agents:
+  max_iterations: 25
+  max_execution_time: 300
+  recursion_limit: 100
+
+memory:
+  vector_store_type: chroma
+  chat_buffer_size: 50
+  relevance_threshold: 0.75
+
+api:
+  rate_limit: 100
+  rate_limit_window: 60
+  max_request_size: 1048576
+
+logging:
+  level: INFO
+  format: json

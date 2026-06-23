@@ -1,0 +1,12 @@
+inherit: base.yaml
+
+llm:
+  temperature: 0
+
+logging:
+  level: INFO
+  format: json
+
+api:
+  reload: false
+  rate_limit: 100

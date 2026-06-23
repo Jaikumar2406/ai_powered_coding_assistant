@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Voice Assistant</h1>
+      <div class="session-bar">
+        <label>Session:</label>
+        <input type="text" id="sessionInput" value="default">
+      </div>
+    </header>
+
+    <div class="chat-box" id="chatBox">
+      <div class="welcome">Start a conversation by typing below.</div>
+    </div>
+
+    <div class="controls">
+      <div class="status-bar" id="statusBar"></div>
+      <div class="toolbar-row">
+        <button id="screenBtn" class="toolbar-btn">Share Screen</button>
+        <span id="screenIndicator" class="screen-indicator"></span>
+      </div>
+      <form class="input-row" id="inputForm">
+        <input type="text" id="textInput" placeholder="Type your message..." autofocus>
+        <button type="submit" id="sendBtn">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <canvas id="screenCanvas" style="display:none;"></canvas>
+  <script src="/script.js"></script>
+</body>
+</html>

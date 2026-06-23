@@ -1,0 +1,13 @@
+inherit: base.yaml
+
+llm:
+  temperature: 0.2
+  max_tokens: 2048
+
+logging:
+  level: DEBUG
+  format: console
+
+api:
+  reload: true
+  rate_limit: 1000
